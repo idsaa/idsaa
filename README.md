@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hola, soy Irma Arreola
 
-<!--
-**idsaa/idsaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería en Software
+📍 Hermosillo, Sonora, México
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Sobre mí
+
+Soy estudiante de Ingeniería en Software con interés en el desarrollo de aplicaciones y bases de datos.
+Me gusta aprender nuevas tecnologías y mejorar mis habilidades de programación.
+
+---
+
+## 🚀 Tecnologías que estoy aprendiendo
+
+* Java
+* C#
+* .NET
+* SQL Server
+* Programación Orientada a Objetos (POO)
+
+---
+
+## 🎯 Objetivo
+
+Busco oportunidades de prácticas profesionales o primer empleo como desarrolladora de software junior.
+
+---
+
+## 📫 Contacto
+
+* GitHub: https://github.com/idsaa
+* Ubicación: Hermosillo, Sonora
